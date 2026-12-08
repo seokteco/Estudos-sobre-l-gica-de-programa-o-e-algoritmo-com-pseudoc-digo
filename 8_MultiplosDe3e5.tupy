@@ -1,0 +1,26 @@
+inteiro numero
+ler (numero)
+
+se numero mod 3 == 0 e numero mod 5 == 0:
+    escrever("é multiplo de 3 e 5")
+senao:
+    escrever("não são multiplos")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#Faça um algoritmo que leia um número inteiro e verifique se ele é múltiplo de 3 e de 5 ao mesmo tempo. 
+#Se for, exiba a mensagem: "É múltiplo de 3 e 5". Caso contrário, exiba: "Não é múltiplo de 3 e 5".

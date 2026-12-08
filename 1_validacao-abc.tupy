@@ -1,0 +1,11 @@
+inteiro a,b,c
+ler (a,b,c)
+se a+b < c:
+    escrever(" a soma A e B é menor que C")
+    
+# real A,B,C
+# ler (A,B,C)
+# real soma <- A + B
+ 
+# se soma < C:
+#     escrever(soma)

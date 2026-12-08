@@ -1,0 +1,11 @@
+lógico VALOR1 <- verdadeiro
+lógico VALOR2 <- falso
+
+ler (VALOR1, VALOR2)
+
+se VALOR1 == verdadeiro e VALOR2 == verdadeiro:
+    escrever("SÃO VERDADEIROS")
+senao se VALOR1 == falso e VALOR2 == falso:
+    escrever(" SÃO FALSOS")
+senao:
+    escrever("São divergentes")

@@ -1,0 +1,9 @@
+inteiro a, b, c
+ler (a,b)
+
+se A == B:
+    c <- A + B 
+    escrever(C)
+senao:
+        c <- A * B 
+    escrever(C)

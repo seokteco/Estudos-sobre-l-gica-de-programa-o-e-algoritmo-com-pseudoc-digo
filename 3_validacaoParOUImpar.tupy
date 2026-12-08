@@ -1,0 +1,7 @@
+real a
+ler(a)
+
+se a mod 2 == 0.0:
+    escrever("Número é par")
+senao:
+    escrever("Número é ímpar")

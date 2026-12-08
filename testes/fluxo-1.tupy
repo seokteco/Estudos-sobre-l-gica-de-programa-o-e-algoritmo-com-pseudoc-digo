@@ -1,0 +1,8 @@
+inteiro a <- 10
+inteiro b <- 20
+
+se a=b:
+    escrever ("são iguais")
+
+senao:
+    escrever("são diferentes")

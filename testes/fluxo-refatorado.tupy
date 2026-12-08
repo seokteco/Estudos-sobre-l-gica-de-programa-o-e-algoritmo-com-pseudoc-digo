@@ -1,0 +1,36 @@
+inteiro a
+inteiro b 
+inteiro c 
+
+
+ler(a)
+ler(b)
+ler(c)
+
+se a > b e a > c:
+    escrever("a é o maior valor")
+senao:
+    se b > c:
+        escrever("b é o maior valor")
+    senao:
+        escrever("c é o maior valor")
+        
+#   se a > b e a > c:
+#    escrever("a é o maior valor")
+#    senao: 
+#    se a == b e a > c:
+#        escrever("a e b são maiores")
+#    senao:
+#       se a == c e a > b:
+#           escrever("a e c são maiores")
+#       senao:
+#           se b > c:
+#               escrever("b é maior")
+#           senao:
+#               se b == c e b > a:
+#                   escrever("b e c são maiores")
+#           senao: 
+#                se a = b e b == c:
+#                    escrever("a, b e c são iguais")
+#                    senao:
+#                        escrever("c é o maior")

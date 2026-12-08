@@ -1,0 +1,22 @@
+real a, b, c
+ler(a, b, c)
+
+se ((a == b) e (a == c) e (b == c)):
+    escrever("Todos os valores são iguais")
+senao:
+    se (a > b) e (a == c):
+        escrever("Os valores de A e C são iguais e maiores que B")
+    senao se (a > c) e (a == b):
+        escrever("Os valores de A e B são iguais e maiores que C")
+    senao se (c > b) e (c == a):
+        escrever("Os valores de A e C são iguais e maiores que B")
+    senao se (b > a) e (b == c):
+        escrever("Os valores de B e C são iguais e maiores que A")
+    senao:
+        se ((a > b) e (a > c)):
+            escrever("A é o maior valor")
+        senao:
+            se (b > c):
+                escrever("B é o maior valor")
+            senao:
+                escrever("C é o maior valor")

@@ -1,0 +1,6 @@
+inteiro num1 <- 1.1  
+inteiro num2 <- 2+2 
+
+inteiro res <- num1 + num2
+
+escrever(res)

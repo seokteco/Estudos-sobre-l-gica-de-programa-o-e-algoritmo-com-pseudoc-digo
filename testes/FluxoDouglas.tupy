@@ -1,0 +1,24 @@
+real a, b, c 
+ler(a, b, c)
+
+se a>b e a>c:
+    escrever("a é o maior valor")
+senao:
+    se b>a e b>c:
+        escrever("b é o maior valor")
+    senao :
+        se c>a e c>b:
+            escrever("c é o maior valor")
+        senao:
+            
+            se a == b e a == c:
+                escrever("todos numeros são iuais")
+            senao:
+                se a == b:
+                    escrever("a e b são maiores")
+                senao:
+                    se a == c:
+                        escrever("a e c são maiores")
+                    senao:
+                        se b == c:
+                            escrever("b e c são maiores")

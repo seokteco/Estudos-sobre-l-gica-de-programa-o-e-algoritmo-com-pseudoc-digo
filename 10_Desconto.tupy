@@ -1,0 +1,17 @@
+real ValorCompra, desconto, valorFinal
+ler(ValorCompra)
+
+se (ValorCompra > 100.0):
+    desconto <- ValorCompra * 0.1
+    valorFinal <- ValorCompra - desconto
+    escrever (valorFinal)
+senao:
+    desconto <- ValorCompra * 0.05
+    valorFinal <- ValorCompra - desconto
+    escrever(valorFinal)
+    
+
+
+
+
+
